@@ -1,0 +1,85 @@
+{
+  "product": "CyberShield Mac Security Auditor",
+  "generated_at": "2026-12-08T20:22:33+01:00",
+  "system": {
+    "computer_name": "Aleksanders-MacBook-Pro.local",
+    "macos_version": "27.2.1",
+    "build_version": "26B131",
+    "model": "MacBookPro17,1",
+    "architecture": "arm64",
+    "checked_at": "2026-12-08T20:22:34+01:00"
+  },
+  "score": 100,
+  "counts": {
+    "pass": 4,
+    "warning": 0,
+    "info": 2,
+    "unknown": 1
+  },
+  "checks": [
+    {
+      "id": "filevault",
+      "title": "FileVault encryption",
+      "category": "Data protection",
+      "status": "pass",
+      "summary": "FileVault is enabled",
+      "details": "FileVault is On.",
+      "recommendation": "Keep FileVault enabled and store your recovery key securely."
+    },
+    {
+      "id": "firewall",
+      "title": "Application Firewall",
+      "category": "Network protection",
+      "status": "pass",
+      "summary": "macOS Application Firewall is enabled",
+      "details": "Firewall is enabled. (State = 1)",
+      "recommendation": "Keep the firewall enabled. Review allowed applications periodically in Firewall Options."
+    },
+    {
+      "id": "gatekeeper",
+      "title": "Gatekeeper",
+      "category": "App protection",
+      "status": "pass",
+      "summary": "Gatekeeper assessments are enabled",
+      "details": "assessments enabled",
+      "recommendation": "Keep Gatekeeper enabled. It helps enforce macOS app security checks."
+    },
+    {
+      "id": "sip",
+      "title": "System Integrity Protection",
+      "category": "System protection",
+      "status": "pass",
+      "summary": "System Integrity Protection is enabled",
+      "details": "System Integrity Protection status: enabled.",
+      "recommendation": "Keep SIP enabled. Changing it requires a deliberate Recovery-mode procedure and should not be done for routine troubleshooting."
+    },
+    {
+      "id": "updates",
+      "title": "Automatic update checks",
+      "category": "Patch management",
+      "status": "unknown",
+      "summary": "Could not determine automatic update-check status",
+      "details": "Automatic checking for updates is turned on",
+      "recommendation": "Review System Settings \u2192 General \u2192 Software Update \u2192 Automatic Updates manually."
+    },
+    {
+      "id": "stealth",
+      "title": "Firewall stealth mode",
+      "category": "Network protection",
+      "status": "info",
+      "summary": "Firewall stealth mode is disabled",
+      "details": "Firewall stealth mode is off",
+      "recommendation": "Consider enabling stealth mode in Firewall Options, particularly when using untrusted networks. This is an optional defense-in-depth setting."
+    },
+    {
+      "id": "backup",
+      "title": "Time Machine backup configuration",
+      "category": "Recovery",
+      "status": "info",
+      "summary": "No Time Machine destination was detected",
+      "details": "tmutil: No destinations configured.",
+      "recommendation": "Consider configuring regular backups. Backups help recovery after device loss, malware, or accidental deletion."
+    }
+  ],
+  "notice": "Read-only baseline checks, not a complete security assessment. Unknown means the check could not be verified; it is not treated as a pass or failure. The score is a simple ratio of passed to warning checks and is not a security rating or guarantee."
+}
